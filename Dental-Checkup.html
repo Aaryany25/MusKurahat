@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>General Dentistry | Muskurahat Dental  Studio</title>
+
+  <!-- Tailwind CDN -->
+  <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+  <!-- <script src="https://unpkg.com/lucide@latest"></script> -->
+  
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Tailwind Custom Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+            colors: {
+            "brand-navy": "#0f172a",
+            "brand-sky": "#7F5D3D",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-50 text-gray-700">
+
+
+<header class="bg-white border-b sticky top-0 z-50">
+
+  <!-- Top Info Bar -->
+  <div id="topBar" class="bg-[#7F5D3D] text-white">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center md:justify-between">
+
+      <!-- Mobile -->
+      <div class="text-xs font-medium md:hidden whitespace-nowrap">
+        9731869915 | Mon–Sat: 10:30 AM – 9:00 PM
+      </div>
+
+      <!-- Desktop -->
+      <div class="hidden md:flex w-full justify-between items-center text-sm">
+        <div class="font-semibold text-lg">
+          9731869915 / 8855096953
+        </div>
+        <div class="text-right leading-relaxed">
+          Mon – Sat: 10:30 AM – 2:00 PM, 3:30 PM – 9:00 PM<br>
+          Tuesday: Closed | Sunday: By Appointment Only
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <div class="container mx-auto px-4 md:px-8 py-3 md:py-5 flex justify-between items-center">
+
+    <!-- Logo Section -->
+    <div class="flex items-center gap-3">
+
+      <!-- Responsive Logo -->
+      <div class="w-14 sm:w-16 md:w-20 lg:w-24">
+        <img 
+          src="assets/webp/logo.jpeg" 
+          alt="Muskurahat Dental Studio" 
+          class="w-full h-auto object-contain"
+          loading="lazy"
+        >
+      </div>
+
+      <!-- Title -->
+      <div class="leading-tight">
+        <h1 class="font-bold text-sm sm:text-base md:text-lg lg:text-xl text-brand-navy uppercase">
+          Muskurahat Dental Studio
+        </h1>
+        <span class="hidden sm:block text-[9px] md:text-xs tracking-wider text-gray-500 uppercase">
+          Multispeciality Dental Clinic & Implant Center
+        </span>
+      </div>
+
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-gray-600">
+
+      <a href="index.html" class="hover:text-brand-sky">Home</a>
+      <a href="About.html" class="hover:text-brand-sky">About</a>
+
+      <div class="relative group">
+        <button class="flex items-center gap-1 text-brand-sky">
+          Services
+          <i data-lucide="chevron-down" class="w-4"></i>
+        </button>
+
+        <div class="absolute left-0 top-full mt-3 w-72 bg-white rounded-lg shadow-xl border
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+          <ul class="py-3 text-sm text-gray-700">
+                       <li><a href="Dental-Checkup.html" class="block px-5 py-2 hover:bg-gray-100">Dental Checkup & Routine Care</a></li>
+            <li><a href="Dental-Emergencies.html" class="block px-5 py-2 hover:bg-gray-100">Dental Emergencies</a></li>
+            <li><a href="Dental Implants.html" class="block px-5 py-2 hover:bg-gray-100">Dental Implants</a></li>
+            <li><a href="Smile Designing.html" class="block px-5 py-2 hover:bg-gray-100">Smile Designing</a></li>
+            <li><a href="Full-Mouth-Rehabilitation.html" class="block px-5 py-2 hover:bg-gray-100">Full Mouth Rehabilitation</a></li>
+            <li><a href="ChildDentalCare.html" class="block px-5 py-2 hover:bg-gray-100">Pediatric Dentistry & Family Care</a></li>
+            <li><a href="Braces.html" class="block px-5 py-2 hover:bg-gray-100">Braces & Aligners</a></li>
+            <li><a href="Restorative Dentistry.html" class="block px-5 py-2 hover:bg-gray-100">Restorative Dentistry</a></li>
+            <li><a href="Root Canal.html" class="block px-5 py-2 hover:bg-gray-100">Root Canal (Endodontics)</a></li>
+            <li><a href="Dentures.html" class="block px-5 py-2 hover:bg-gray-100">Complete and Partial Dentures</a></li>
+
+          </ul>
+        </div>
+      </div>
+
+      <a href="CaseGallary.html" class="hover:text-brand-sky">Case Gallary</a>
+      <a href="Gallary.html" class="hover:text-brand-sky">Gallery</a>
+
+      <a href="Contact.html" class="bg-brand-sky text-white px-5 py-2 rounded-md hover:opacity-90">
+        Book Appointment
+      </a>
+
+    </nav>
+
+    <!-- Mobile Button -->
+    <button id="menuBtn" class="lg:hidden text-gray-700">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="lg:hidden hidden bg-white border-t shadow-md">
+    <nav class="flex flex-col text-sm font-medium text-gray-700">
+
+      <a href="index.html" class="px-5 py-3 hover:bg-gray-100">Home</a>
+      <a href="About.html" class="px-5 py-3 hover:bg-gray-100">About</a>
+
+      <div class="px-5 py-3 font-semibold text-brand-navy border-t">
+        Services
+      </div>
+
+       <a href="Dental-Checkup.html" class="px-8 py-2 hover:bg-gray-100">Dental Checkup & Routine Care</a>
+      <a href="Dental-Emergencies.html" class="px-8 py-2 hover:bg-gray-100">Dental Emergencies</a>
+      <a href="Dental Implants.html" class="px-8 py-2 hover:bg-gray-100">Dental Implants</a>
+      <a href="Smile Designing.html" class="px-8 py-2 hover:bg-gray-100">Smile Designing</a>
+      <a href="Full-Mouth-Rehabilitation.html" class="px-8 py-2 hover:bg-gray-100">Full Mouth Rehabilitation</a>
+      <a href="ChildDentalCare.html" class="px-8 py-2 hover:bg-gray-100">Pediatric Dentistry & Family Care</a>
+      <a href="Braces.html" class="px-8 py-2 hover:bg-gray-100">Braces & Aligners</a>
+      <a href="Restorative Dentistry.html" class="px-8 py-2 hover:bg-gray-100">Restorative Dentistry</a>
+      <a href="Root Canal.html" class="px-8 py-2 hover:bg-gray-100">Root Canal Treatment </a>
+      <a href="Dentures.html" class="block px-5 py-2 hover:bg-gray-100">Complete and Partial Dentures</a>
+
+
+      <a href="CaseGallary.html" class="px-5 py-3 hover:bg-gray-100 border-t">Case Gallary</a>
+      <a href="Gallary.html" class="px-5 py-3 hover:bg-gray-100">Gallery</a>
+
+      <a href="Contact.html" class="px-5 py-3 bg-brand-sky text-white text-center">
+        Book Appointment
+      </a>
+
+    </nav>
+  </div>
+
+</header>
+  <!-- PAGE TITLE -->
+  <section class="bg-gray-100 py-12">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-sm text-gray-500 mb-2">
+        <a href="index.html" class="hover:underline">Home</a> / Dental Checkup and Routine
+      </p>
+      <h1 class="text-3xl font-bold text-brand-navy">
+       Dental Checkup and Routine
+      </h1>
+
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <section class="py-16 px-10" >
+   <!-- Dental Checkup & Routine Care Content -->
+ <div class="space-y-10 px-20 max-w-7xl mx-auto px-6">
+
+  <!-- Overview -->
+  <div>
+    <h2 class="text-2xl font-bold text-brand-navy mb-4">
+      Dental Checkup & Routine Care
+    </h2>
+    <p class="text-sm leading-relaxed text-gray-600 mb-4">
+      Dental checkup and routine care form the foundation of good oral health. Regular dental visits help prevent common problems such as tooth decay, gum disease, bad breath, and tooth loss. At Muskurahat Dental Studio, we focus on early detection, preventive care, and patient education to help you maintain a healthy smile for life.
+    </p>
+    <p class="text-sm leading-relaxed text-gray-600">
+      Routine dental care not only keeps your teeth clean and strong but also reduces the need for complex and expensive treatments in the future. A simple checkup today can save you from major dental issues tomorrow.
+    </p>
+  </div>
+
+  <!-- What Includes -->
+  <div>
+    <h3 class="text-xl font-semibold text-brand-navy mb-3">
+      What Does a Dental Checkup Include?
+    </h3>
+    <ul class="list-disc pl-5 text-sm space-y-2 text-gray-600">
+      <li>Detailed examination of teeth, gums, and oral tissues</li>
+      <li>Detection of cavities, plaque, and tartar buildup</li>
+      <li>Evaluation of gum health and early signs of gum disease</li>
+      <li>Bite and jaw assessment</li>
+      <li>Digital X-rays when required for accurate diagnosis</li>
+      <li>Professional scaling and polishing for thorough cleaning</li>
+    </ul>
+  </div>
+
+  <!-- Importance -->
+  <div>
+    <h3 class="text-xl font-semibold text-brand-navy mb-3">
+      Why is Routine Dental Care Important?
+    </h3>
+    <p class="text-sm leading-relaxed text-gray-600 mb-4">
+      Many dental problems develop silently without causing pain in the early stages. Routine dental care helps identify these issues early, making treatment simpler, faster, and more comfortable.
+    </p>
+    <ul class="list-disc pl-5 text-sm space-y-2 text-gray-600">
+      <li>Prevents tooth decay and gum disease</li>
+      <li>Maintains fresh breath and oral hygiene</li>
+      <li>Reduces risk of tooth loss</li>
+      <li>Supports overall health and well-being</li>
+    </ul>
+  </div>
+
+  <!-- When to Visit -->
+  <div>
+    <h3 class="text-xl font-semibold text-brand-navy mb-3">
+      When Should You Visit a Dentist?
+    </h3>
+    <ul class="list-disc pl-5 text-sm space-y-2 text-gray-600">
+      <li>Every 6 months for routine dental checkups</li>
+      <li>If you experience tooth pain or sensitivity</li>
+      <li>Bleeding, swollen, or painful gums</li>
+      <li>Persistent bad breath</li>
+      <li>Visible plaque or tartar buildup</li>
+    </ul>
+  </div>
+
+  <!-- Who Needs -->
+  <div>
+    <h3 class="text-xl font-semibold text-brand-navy mb-3">
+      Who Should Opt for Routine Dental Checkups?
+    </h3>
+    <p class="text-sm leading-relaxed text-gray-600 mb-4">
+      Dental checkups are essential for people of all age groups. Preventive dental care helps maintain oral health and avoid serious dental problems in the future.
+    </p>
+    <ul class="list-disc pl-5 text-sm space-y-2 text-gray-600">
+      <li>Children and teenagers</li>
+      <li>Adults and senior citizens</li>
+      <li>Patients with existing dental treatments</li>
+      <li>Individuals with medical conditions such as diabetes</li>
+    </ul>
+  </div>
+
+  <!-- Why Choose -->
+  <div>
+    <h3 class="text-xl font-semibold text-brand-navy mb-3">
+      Why Choose Muskurahat Dental Studio?
+    </h3>
+    <ul class="space-y-2 text-sm text-gray-600">
+      <li>✔ Experienced dentists focused on preventive care</li>
+      <li>✔ Gentle and painless dental procedures</li>
+      <li>✔ Modern equipment and digital diagnostic tools</li>
+      <li>✔ Personalized oral hygiene guidance</li>
+      <li>✔ Safe, clean, and patient-friendly environment</li>
+    </ul>
+  </div>
+
+  <!-- Tips -->
+  <div>
+    <h3 class="text-xl font-semibold text-brand-navy mb-3">
+      Tips to Maintain Good Oral Health
+    </h3>
+    <ul class="list-disc pl-5 text-sm space-y-2 text-gray-600">
+      <li>Brush twice daily using fluoride toothpaste</li>
+      <li>Floss regularly to remove food particles between teeth</li>
+      <li>Limit sugary foods and beverages</li>
+      <li>Drink plenty of water</li>
+      <li>Schedule dental checkups every six months</li>
+    </ul>
+  </div>
+
+  <!-- Closing -->
+  <div>
+    <p class="text-sm leading-relaxed text-gray-600">
+      At Muskurahat Dental Studio, we believe prevention is the key to lifelong oral health. Our dental checkup and routine care services are designed to keep your smile healthy, confident, and pain-free. Book your appointment today and take the first step toward better dental health.
+    </p>
+  </div>
+
+</div>
+
+  </section>
+
+  <!-- FOOTER -->
+ <footer class="bg-gray-900 text-gray-500 py-8 text-center text-xs">
+        <p>&copy; 2026 Muskurahat DENTAL Studio. All Rights Reserved. | Designed by Spine India Technologies</p>
+    </footer>
+<script src="assets/js/script.js"></script>
+
+<script>
+  lucide.createIcons();
+</script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Muskurahat Dental Studio</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+            colors: {
+            "brand-navy": "#0f172a",
+            "brand-sky": "#7F5D3D",
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-50 text-gray-700">
+ <header class="bg-white border-b sticky top-0 z-50">
+
+  <!-- Top Info Bar -->
+  <div id="topBar" class="bg-[#7F5D3D] text-white">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center md:justify-between">
+
+      <!-- Mobile -->
+      <div class="text-xs font-medium md:hidden whitespace-nowrap">
+        9731869915 | Mon–Sat: 10:30 AM – 9:00 PM
+      </div>
+
+      <!-- Desktop -->
+      <div class="hidden md:flex w-full justify-between items-center text-sm">
+        <div class="font-semibold text-lg">
+          9731869915 / 8855096953
+        </div>
+        <div class="text-right leading-relaxed">
+          Mon – Sat: 10:30 AM – 2:00 PM, 3:30 PM – 9:00 PM<br>
+          Tuesday: Closed | Sunday: By Appointment Only
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <div class="container mx-auto px-4 md:px-8 py-3 md:py-5 flex justify-between items-center">
+
+    <!-- Logo Section -->
+    <div class="flex items-center gap-3">
+
+      <!-- Responsive Logo -->
+      <div class="w-14 sm:w-16 md:w-20 lg:w-24">
+        <img 
+          src="assets/webp/logo.jpeg" 
+          alt="Muskurahat Dental Studio" 
+          class="w-full h-auto object-contain"
+          loading="lazy"
+        >
+      </div>
+
+      <!-- Title -->
+      <div class="leading-tight">
+        <h1 class="font-bold text-sm sm:text-base md:text-lg lg:text-xl text-brand-navy uppercase">
+          Muskurahat Dental Studio
+        </h1>
+        <span class="hidden sm:block text-[9px] md:text-xs tracking-wider text-gray-500 uppercase">
+          Multispeciality Dental Clinic & Implant Center
+        </span>
+      </div>
+
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-gray-600">
+
+      <a href="index.html" class="hover:text-brand-sky">Home</a>
+      <a href="About.html" class="hover:text-brand-sky">About</a>
+
+      <div class="relative group">
+        <button class="flex items-center gap-1 hover:text-brand-sky">
+          Services
+          <i data-lucide="chevron-down" class="w-4"></i>
+        </button>
+
+        <div class="absolute left-0 top-full mt-3 w-72 bg-white rounded-lg shadow-xl border
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+          <ul class="py-3 text-sm text-gray-700">
+                       <li><a href="Dental-Checkup.html" class="block px-5 py-2 hover:bg-gray-100">Dental Checkup & Routine Care</a></li>
+            <li><a href="Dental-Emergencies.html" class="block px-5 py-2 hover:bg-gray-100">Dental Emergencies</a></li>
+            <li><a href="Dental Implants.html" class="block px-5 py-2 hover:bg-gray-100">Dental Implants</a></li>
+            <li><a href="Smile Designing.html" class="block px-5 py-2 hover:bg-gray-100">Smile Designing</a></li>
+            <li><a href="Full-Mouth-Rehabilitation.html" class="block px-5 py-2 hover:bg-gray-100">Full Mouth Rehabilitation</a></li>
+            <li><a href="ChildDentalCare.html" class="block px-5 py-2 hover:bg-gray-100">Pediatric Dentistry & Family Care</a></li>
+            <li><a href="Braces.html" class="block px-5 py-2 hover:bg-gray-100">Braces & Aligners</a></li>
+            <li><a href="Restorative Dentistry.html" class="block px-5 py-2 hover:bg-gray-100">Restorative Dentistry</a></li>
+            <li><a href="Root Canal.html" class="block px-5 py-2 hover:bg-gray-100">Root Canal (Endodontics)</a></li>
+            <li><a href="Dentures.html" class="block px-5 py-2 hover:bg-gray-100">Complete and Partial Dentures</a></li>
+
+          </ul>
+        </div>
+      </div>
+
+      <a href="CaseGallary.html" class="text-brand-sky">Case Gallary</a>
+      <a href="Gallary.html" class="hover:text-brand-sky">Gallery</a>
+
+      <a href="Contact.html" class="bg-brand-sky text-white px-5 py-2 rounded-md hover:opacity-90">
+        Book Appointment
+      </a>
+
+    </nav>
+
+    <!-- Mobile Button -->
+    <button id="menuBtn" class="lg:hidden text-gray-700">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="lg:hidden hidden bg-white border-t shadow-md">
+    <nav class="flex flex-col text-sm font-medium text-gray-700">
+
+      <a href="index.html" class="px-5 py-3 hover:bg-gray-100">Home</a>
+      <a href="About.html" class="px-5 py-3 hover:bg-gray-100">About</a>
+
+      <div class="px-5 py-3 font-semibold text-brand-navy border-t">
+        Services
+      </div>
+
+       <a href="Dental-Checkup.html" class="px-8 py-2 hover:bg-gray-100">Dental Checkup & Routine Care</a>
+      <a href="Dental-Emergencies.html" class="px-8 py-2 hover:bg-gray-100">Dental Emergencies</a>
+      <a href="Dental Implants.html" class="px-8 py-2 hover:bg-gray-100">Dental Implants</a>
+      <a href="Smile Designing.html" class="px-8 py-2 hover:bg-gray-100">Smile Designing</a>
+      <a href="Full-Mouth-Rehabilitation.html" class="px-8 py-2 hover:bg-gray-100">Full Mouth Rehabilitation</a>
+      <a href="ChildDentalCare.html" class="px-8 py-2 hover:bg-gray-100">Pediatric Dentistry & Family Care</a>
+      <a href="Braces.html" class="px-8 py-2 hover:bg-gray-100">Braces & Aligners</a>
+      <a href="Restorative Dentistry.html" class="px-8 py-2 hover:bg-gray-100">Restorative Dentistry</a>
+      <a href="Root Canal.html" class="px-8 py-2 hover:bg-gray-100">Root Canal Treatment </a>
+      <a href="Dentures.html" class="block px-5 py-2 hover:bg-gray-100">Complete and Partial Dentures</a>
+
+
+      <a href="CaseGallary.html" class="px-5 py-3 hover:bg-gray-100 border-t">Case Gallary</a>
+      <a href="Gallary.html" class="px-5 py-3 hover:bg-gray-100">Gallery</a>
+
+      <a href="Contact.html" class="px-5 py-3 bg-brand-sky text-white text-center">
+        Book Appointment
+      </a>
+
+    </nav>
+  </div>
+
+</header>
+  <!-- PAGE TITLE -->
+  <section class="bg-gray-100 py-14">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p class="text-sm text-gray-500 mb-2">
+        <a href="index.html" class="hover:underline">Home</a> / Case Gallary
+      </p>
+      <h1 class="text-3xl font-bold text-brand-navy">Case Gallary</h1>
+      <p class="text-sm text-gray-600 mt-3">
+        <!-- A glimpse of our clinic, treatments, and patient-friendly environment -->
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <!-- Grid -->
+      <div class="grid gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+
+        <!-- Image Card -->
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/1.jpeg" alt="Clinic Interior"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (1).jpeg" alt="Dental Chair"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (2).jpeg" alt="Treatment Room"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (3).jpeg" alt="Clinic Reception"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (4).jpeg" alt="Dental Equipment"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (5).jpeg" alt="Doctor Consultation"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (6).jpeg" alt="Patient Care"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+
+        <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (7).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+ <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (8).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (9).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (10).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (11).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (12).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (13).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (14).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (15).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (16).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (17).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (18).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/case study (19).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div> <div class="group overflow-hidden rounded-xl shadow-md bg-white">
+          <img src="assets/imgs/Case Gallary (20).jpeg" alt="Clinic Hygiene"
+               class="w-full h-60 object-cover group-hover:scale-105 transition duration-300">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-500 py-8 text-center text-xs">
+    <p>&copy; 2026 Muskurahat DENTAL Studio. All Rights Reserved.</p>
+  </footer>
+<script src="assets/js/script.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+
+</body>
+</html>

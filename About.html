@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskurahat Dental Studio - Trusted Dentist in Vasai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --brand-navy: #001529;
+            --brand-sky:#7F5D3D;
+        }
+        .bg-brand-navy { background-color: var(--brand-navy); }
+        .bg-brand-sky { background-color: var(--brand-sky); }
+        .text-brand-sky { color: var(--brand-sky); }
+        .border-brand-sky { border-color: var(--brand-sky); }
+        
+        /* Custom scrollbar for gallery */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-white font-sans text-slate-700">
+<header class="bg-white border-b sticky top-0 z-50">
+
+  <!-- Top Info Bar -->
+  <div id="topBar" class="bg-[#7F5D3D] text-white">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center md:justify-between">
+
+      <!-- Mobile -->
+      <div class="text-xs font-medium md:hidden whitespace-nowrap">
+        9731869915 | Mon–Sat: 10:30 AM – 9:00 PM
+      </div>
+
+      <!-- Desktop -->
+      <div class="hidden md:flex w-full justify-between items-center text-sm">
+        <div class="font-semibold text-lg">
+          9731869915 / 8855096953
+        </div>
+        <div class="text-right leading-relaxed">
+          Mon – Sat: 10:30 AM – 2:00 PM, 3:30 PM – 9:00 PM<br>
+          Tuesday: Closed | Sunday: By Appointment Only
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <div class="container mx-auto px-4 md:px-8 py-3 md:py-5 flex justify-between items-center">
+
+    <!-- Logo Section -->
+    <div class="flex items-center gap-3">
+
+      <!-- Responsive Logo -->
+      <div class="w-14 sm:w-16 md:w-20 lg:w-24">
+        <img 
+          src="assets/webp/logo.jpeg" 
+          alt="Muskurahat Dental Studio" 
+          class="w-full h-auto object-contain"
+          loading="lazy"
+        >
+      </div>
+
+      <!-- Title -->
+      <div class="leading-tight">
+        <h1 class="font-bold text-sm sm:text-base md:text-lg lg:text-xl text-brand-navy uppercase">
+          Muskurahat Dental Studio
+        </h1>
+        <span class="hidden sm:block text-[9px] md:text-xs tracking-wider text-gray-500 uppercase">
+          Multispeciality Dental Clinic & Implant Center
+        </span>
+      </div>
+
+    </div>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-gray-600">
+
+      <a href="index.html" class="hover:text-brand-sky">Home</a>
+      <a href="About.html" class="text-brand-sky">About</a>
+
+      <div class="relative group">
+        <button class="flex items-center gap-1 hover:text-brand-sky">
+          Services
+          <i data-lucide="chevron-down" class="w-4"></i>
+        </button>
+
+        <div class="absolute left-0 top-full mt-3 w-72 bg-white rounded-lg shadow-xl border
+                    opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+          <ul class="py-3 text-sm text-gray-700">
+                       <li><a href="Dental-Checkup.html" class="block px-5 py-2 hover:bg-gray-100">Dental Checkup & Routine Care</a></li>
+            <li><a href="Dental-Emergencies.html" class="block px-5 py-2 hover:bg-gray-100">Dental Emergencies</a></li>
+            <li><a href="Dental Implants.html" class="block px-5 py-2 hover:bg-gray-100">Dental Implants</a></li>
+            <li><a href="Smile Designing.html" class="block px-5 py-2 hover:bg-gray-100">Smile Designing</a></li>
+            <li><a href="Full-Mouth-Rehabilitation.html" class="block px-5 py-2 hover:bg-gray-100">Full Mouth Rehabilitation</a></li>
+            <li><a href="ChildDentalCare.html" class="block px-5 py-2 hover:bg-gray-100">Pediatric Dentistry & Family Care</a></li>
+            <li><a href="Braces.html" class="block px-5 py-2 hover:bg-gray-100">Braces & Aligners</a></li>
+            <li><a href="Restorative Dentistry.html" class="block px-5 py-2 hover:bg-gray-100">Restorative Dentistry</a></li>
+            <li><a href="Root Canal.html" class="block px-5 py-2 hover:bg-gray-100">Root Canal (Endodontics)</a></li>
+            <li><a href="Dentures.html" class="block px-5 py-2 hover:bg-gray-100">Complete and Partial Dentures</a></li>
+
+          </ul>
+        </div>
+      </div>
+
+      <a href="CaseGallary.html" class="hover:text-brand-sky">Case Gallary</a>
+      <a href="Gallary.html" class="hover:text-brand-sky">Gallery</a>
+
+      <a href="Contact.html" class="bg-brand-sky text-white px-5 py-2 rounded-md hover:opacity-90">
+        Book Appointment
+      </a>
+
+    </nav>
+
+    <!-- Mobile Button -->
+    <button id="menuBtn" class="lg:hidden text-gray-700">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="lg:hidden hidden bg-white border-t shadow-md">
+    <nav class="flex flex-col text-sm font-medium text-gray-700">
+
+      <a href="index.html" class="px-5 py-3 hover:bg-gray-100">Home</a>
+      <a href="About.html" class="px-5 py-3 hover:bg-gray-100">About</a>
+
+      <div class="px-5 py-3 font-semibold text-brand-navy border-t">
+        Services
+      </div>
+
+       <a href="Dental-Checkup.html" class="px-8 py-2 hover:bg-gray-100">Dental Checkup & Routine Care</a>
+      <a href="Dental-Emergencies.html" class="px-8 py-2 hover:bg-gray-100">Dental Emergencies</a>
+      <a href="Dental Implants.html" class="px-8 py-2 hover:bg-gray-100">Dental Implants</a>
+      <a href="Smile Designing.html" class="px-8 py-2 hover:bg-gray-100">Smile Designing</a>
+      <a href="Full-Mouth-Rehabilitation.html" class="px-8 py-2 hover:bg-gray-100">Full Mouth Rehabilitation</a>
+      <a href="ChildDentalCare.html" class="px-8 py-2 hover:bg-gray-100">Pediatric Dentistry & Family Care</a>
+      <a href="Braces.html" class="px-8 py-2 hover:bg-gray-100">Braces & Aligners</a>
+      <a href="Restorative Dentistry.html" class="px-8 py-2 hover:bg-gray-100">Restorative Dentistry</a>
+      <a href="Root Canal.html" class="px-8 py-2 hover:bg-gray-100">Root Canal Treatment </a>
+      <a href="Dentures.html" class="block px-5 py-2 hover:bg-gray-100">Complete and Partial Dentures</a>
+
+
+      <a href="CaseGallary.html" class="px-5 py-3 hover:bg-gray-100 border-t">Case Gallary</a>
+      <a href="Gallary.html" class="px-5 py-3 hover:bg-gray-100">Gallery</a>
+
+      <a href="Contact.html" class="px-5 py-3 bg-brand-sky text-white text-center">
+        Book Appointment
+      </a>
+
+    </nav>
+  </div>
+
+</header>
+
+
+
+    <section class="py-20 container mx-auto px-6 md:px-12 grid lg:grid-cols-2 gap-12 items-center">
+  <div>
+    <h3 class="text-2xl font-bold text-brand-navy mb-8 border-l-4 border-brand-sky pl-4">
+      Why Choose Muskurahat Dental Studio?
+    </h3>
+
+    <div class="space-y-6">
+      <!-- Expert Dental Care -->
+      <div class="flex gap-4">
+        <div class="text-brand-sky">
+          <i data-lucide="award"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-brand-navy">Expert Dental Care</h4>
+          <p class="text-sm text-gray-500">
+            Specialized dentists experienced in complex dental surgeries and advanced aesthetic treatments.
+          </p>
+        </div>
+      </div>
+
+      <!-- Sterilized Environment -->
+      <div class="flex gap-4">
+        <div class="text-brand-sky">
+          <i data-lucide="shield-check"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-brand-navy">Sterilized Environment</h4>
+          <p class="text-sm text-gray-500">
+            100% instrument sterilization with strict adherence to dental studio hygiene and safety standards.
+          </p>
+        </div>
+      </div>
+
+      <!-- Modern Technology -->
+      <div class="flex gap-4">
+        <div class="text-brand-sky">
+          <i data-lucide="cpu"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-brand-navy">Modern Technology</h4>
+          <p class="text-sm text-gray-500">
+            Advanced digital X-rays, painless rotary endodontics, intraoral cameras, and digital scanners.
+          </p>
+        </div>
+      </div>
+
+      <!-- We Value Your Time -->
+      <div class="flex gap-4">
+        <div class="text-brand-sky">
+          <i data-lucide="clock"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-brand-navy">We Value Your Time</h4>
+          <p class="text-sm text-gray-500">
+            On-time appointments with smooth, hassle-free treatment and minimal waiting.
+          </p>
+        </div>
+      </div>
+
+      <!-- Transparent Pricing & Honest Guidance -->
+      <div class="flex gap-4">
+        <div class="text-brand-sky">
+          <i data-lucide="handshake"></i>
+        </div>
+        <div>
+          <h4 class="font-bold text-brand-navy">Transparent Pricing & Honest Guidance</h4>
+          <p class="text-sm text-gray-500">
+            We believe in open and honest conversations about treatment options and costs. You’ll know exactly what to expect and what you’ll pay before starting treatment — ensuring clarity, comfort, and complete trust.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Side Images -->
+  <div class="grid grid-cols-2 gap-4">
+    <!-- <img src="assets/webp/DSC09794.jpg" /> -->
+    <!-- <img src="assets/webp/DSC09813.webp" /> -->
+<div class="space-y-4">
+      <img src="assets/webp/DSC09794.jpg" />
+      <img src="assets/webp/DSC09813.webp" />
+    </div>
+    <div class="space-y-4">
+      <img src="assets/webp/DSC09798.webp" />
+      <img src="assets/webp/DSC09864.webp" />
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!-- <section id="about" class="bg-brand-navy text-white py-16">
+        <div class="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h3 class="text-3xl font-bold mb-4">Meet Dr. Komal Majumdar</h3>
+                <h4 class="text-brand-sky font-medium mb-6">Your Family Dentist in Koparkhairane</h4>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                    Dr. Komal Majumdar (B.D.S) is a renowned Dental Surgeon specializing in Cosmetic Dentistry. 
+                    With a vision to make dental care accessible and painless, she established Om Dental Studio 
+                    as a center of excellence in Navi Mumbai.
+                </p>
+                <ul class="space-y-2 text-sm text-gray-300 mb-8">
+                    <li class="flex gap-2"><i data-lucide="check" class="w-4 text-brand-sky"></i> Root Canal Specialist</li>
+                    <li class="flex gap-2"><i data-lucide="check" class="w-4 text-brand-sky"></i> Certified Implantologist</li>
+                </ul>
+                <button class="border border-brand-sky text-brand-sky px-8 py-2 rounded-full hover:bg-brand-sky hover:text-white transition">Read Biography</button>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative w-64 h-80">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71f153671f?auto=format&fit=crop&q=80" class="w-full h-full object-cover rounded-lg grayscale hover:grayscale-0 transition duration-500">
+                    <div class="absolute -bottom-4 -right-4 w-full h-full border-2 border-brand-sky rounded-lg -z-10"></div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+<section id="about" class="bg-brand-navy text-white py-16">
+  <div class="container mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- Content -->
+    <div class="order-2 md:order-1">
+      <h3 class="text-3xl font-bold mb-2">Dr. Manorama Singh</h3>
+      <h4 class="text-brand-sky font-medium mb-6">Head Dentist & Studioal Director</h4>
+
+      <p class="text-gray-400 text-lg leading-relaxed mb-6">
+     Dr. Manorama Vijay Singh is a skilled Maxillofacial Prosthodontist and
+        Implantologist with a strong academic foundation and hands-on clinical
+        experience. She completed her BDS from KLE University, Belgaum in 2019,
+        followed by an MDS in Prosthodontics from Mangalore in 2023.
+        <br><br>
+        She specializes in crowns, bridges, dentures, full-mouth rehabilitation,
+        and smile design. Her advanced implant training includes a Fellowship in
+        Advanced Implantology and the ITI Advanced Level Implant Course (2021).
+        <br><br>
+        A proud member of ITI, IPS, and ISPRP, she has over 3 years of consulting
+        experience across Mumbai and Gujarat. Her approach blends science and art,
+        ensuring ethical, comfortable, and lasting results —
+        <strong>Every Muskurahat Matters.</strong>
+      </p>
+
+      <!-- Specialists -->
+     <!-- <h5 class="font-semibold mb-4 text-white">MDS Specialist Consultants</h5>
+
+<ul class="space-y-4 text-sm text-gray-300 mb-8">
+
+  <li class="flex gap-3">
+    <i data-lucide="check" class="w-4 mt-1 text-brand-sky"></i>
+    <p>
+      <span class="text-white font-semibold">
+        Prosthodontist (MDS – Prosthodontics)
+      </span><br>
+      Specialist in crowns, bridges, dentures, veneers, smile designing, and
+      full-mouth rehabilitation. Focuses on restoring function, aesthetics,
+      and patient confidence.
+    </p>
+  </li>
+
+  <li class="flex gap-3">
+    <i data-lucide="check" class="w-4 mt-1 text-brand-sky"></i>
+    <p>
+      <span class="text-white font-semibold">
+        Orthodontist (MDS – Orthodontics & Dentofacial Orthopedics)
+      </span><br>
+      Expert in braces, clear aligners (Invisalign), and jaw correction.
+      Improves tooth alignment, facial harmony, and long-term oral health.
+    </p>
+  </li>
+
+  <li class="flex gap-3">
+    <i data-lucide="check" class="w-4 mt-1 text-brand-sky"></i>
+    <p>
+      <span class="text-white font-semibold">
+        Oral & Maxillofacial Surgeon (MDS – Oral Surgery)
+      </span><br>
+      Handles wisdom tooth removal, dental implants, facial trauma,
+      jaw surgeries, cysts, and biopsies with precision and safety.
+    </p>
+  </li>
+
+  <li class="flex gap-3">
+    <i data-lucide="check" class="w-4 mt-1 text-brand-sky"></i>
+    <p>
+      <span class="text-white font-semibold">
+        Endodontist (MDS – Conservative Dentistry & Endodontics)
+      </span><br>
+      Specialist in painless root canal treatments, microscopic dentistry,
+      aesthetic fillings, and advanced tooth-preservation techniques.
+    </p>
+  </li>
+
+  <li class="flex gap-3">
+    <i data-lucide="check" class="w-4 mt-1 text-brand-sky"></i>
+    <p>
+      <span class="text-white font-semibold">
+        Periodontist (MDS – Periodontology)
+      </span><br>
+      Expert in gum treatments, laser therapy, flap surgeries,
+      bone grafting, and implant maintenance with a focus on
+      long-term gum and tooth stability.
+    </p>
+  </li>
+
+  <li class="flex gap-3">
+    <i data-lucide="check" class="w-4 mt-1 text-brand-sky"></i>
+    <p>
+      <span class="text-white font-semibold">
+        Pedodontist (MDS – Pediatric Dentistry)
+      </span><br>
+      Specialist in children’s dental care including preventive dentistry,
+      painless treatments, habit correction, and behavior management.
+    </p>
+  </li>
+
+</ul>
+ -->
+
+     
+    </div>
+
+    <!-- Image -->
+    <div class="order-1 md:order-2 flex justify-center">
+      <div class="relative h-[800px]">
+        <img
+          src="assets/webp/manorama maam.jfif"
+          alt="Dr Manorama Singh"
+          class="w-full h-full object-cover rounded-lg  transition duration-500"
+        />
+        <div class="absolute -bottom-4 -right-4 w-full h-full border-2 border-brand-sky rounded-lg -z-10"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="treatments" class="py-20 bg-gray-50 text-center">
+  <h3 class="text-2xl font-bold text-brand-navy">Complete Dental Treatments</h3>
+  <p class="text-gray-400 text-xs tracking-widest uppercase mb-12">
+    All Services Under One Roof
+  </p>
+
+  <div class="container mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+  <!-- Dental Checkup & Routine Care -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+    <!-- <div class="w-20 h-20 bg-gray-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-brand-sky group-hover:text-white transition"> -->
+      <img src="https://imgs.search.brave.com/XqvNficJxuF69jgmzVqyZT5jEhsiEAOyk6YEbN84xFE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNjkv/MDMxLzQxOS9zbWFs/bC9jbG9zZXVwLW9m/LWRlbnRhbC1jaGVj/a3VwLXdpdGgtaGVh/bHRoeS13aGl0ZS10/ZWV0aC1hbmQtc21p/bGUtb3JhbC1oeWdp/ZW5lLWFuZC1kZW50/aXN0LWV4YW1pbmF0/aW9uLWNvbmNlcHQt/ZnJlZS1waG90by5q/cGc" alt="" class="rounded">
+    <!-- </div> -->
+    <h4 class="font-bold text-lg mb-3">Dental Checkup & Routine Care</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Regular dental examinations, cleanings, and preventive oral care.
+    </p>
+   <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Dental Checkup & Routine Care">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Dental Emergencies -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+    
+    <img src="https://imgs.search.brave.com/2Q7EydwhZWft9cElyHPxjBVlMNk_DrkecvdfGh76u7U/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/ZW1lcmdlbmN5ZGVu/dGFsY2VudGVyLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAx/OS8wOS9pbWctaG9t/ZS1zbGlkZS1yaWdo/dC5qcGc" alt="">
+    <h4 class="font-bold text-lg mb-3">Dental Emergencies</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Immediate care for tooth pain, trauma, swelling, and dental injuries.
+    </p>
+ <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Dental Emergencies">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Dental Implants -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+    
+    <img src="https://imgs.search.brave.com/OLYwNlh9qnGF3bpBnoWvL91IVB1nINFoR-DNEO7oHNY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YmZsZHIuY29tL1Ix/VklJTVVZL2F0LzN2/N2huZjY2d3Noemho/d2h3N3ZwdHMvY2xl/YXJjaG9pY2UtZGVu/dGFsLWltcGxhbnRz/LWNvc3QtZ3VpZGUt/aG9sZGluZy1kZW50/dXJlLWFyY2gucG5n/P2Zvcm1hdD1qcGcm/YXV0bz13ZWJw" alt="">
+    <h4 class="font-bold text-lg mb-3">Dental Implants</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Long-lasting and natural-looking replacement for missing teeth.
+    </p>
+<a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Dental Implants">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Smile Designing -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+    
+    <img src="https://imgs.search.brave.com/9p6Bg7ygtkKGz2i-GuM3rskFWxb80GmJ-1YKW437-fw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9saWZl/YmVycmllc2hlYWx0/aC5pbi93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNS8wMS9zbWls/ZS1kZXNpZ25pbmct/dHJlYXRtZW50Lmpw/Zw" alt="">
+    <h4 class="font-bold text-lg mb-3">Smile Designing</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Cosmetic dental treatments to enhance smile aesthetics and confidence.
+    </p>
+   <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Smile Designing">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Full Mouth Rehabilitation -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+   
+    <img src="https://imgs.search.brave.com/g5ln5qBeLOjYTco0XvFnMJjOPsf-6u7a891I_FoaDlM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ibG9n/Z2VyLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9pbWcvYi9SMjl2/WjJ4bC9BVnZYc0Vp/RU8ybm82aHFYRm1o/cWlkS2dycG1zM0VN/aFpzNDQ5bDg0OV9u/b3hDSm9BMnIxdGNq/TEZXVkdNa2l5cWlS/THZUNjBENGVCdEJF/aVQ4SV9KckpIMnlw/ZmplUzZRRkxZV0M4/aXJObmFaNmZsZ0pN/b0tvV1FHTmtra2RS/cE5VVUJta2ZPelBk/ZW14dm8zcmpqbGV1/a0dyOG5UWHNGR0JQ/ZnVGQmVFbTdGYlIt/QkVPajJEUW5hczhU/MUtndmtZeWMvdzMy/MC1oMjY3LzAwJTIw/U21pbGUlMjBNYWtl/b3ZlciUyMGF0JTIw/SmFtbmFnYXIuanBn" alt="">
+    <h4 class="font-bold text-lg mb-3">Full Mouth Rehabilitation</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Complete restoration of bite, function, and overall oral health.
+    </p>
+   <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Full Mouth Rehabilitation">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Pediatric Dentistry & Family Care -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+
+    <img src="https://imgs.search.brave.com/tQX1JXc6urQXLob_jI8ho8joz3Kl_8SdBTtSg50g0jE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNjk0/ODM1MDI2L3Bob3Rv/L3RlYWNoaW5nLWNo/aWxkLXRvLXRha2lu/Zy1jYXJlLW9mLXRl/ZXRoLndlYnA_YT0x/JmI9MSZzPTYxMng2/MTImdz0wJms9MjAm/Yz03bDBHTmw4c2Nv/UWVLZ01mOVp5c0Vo/ZzluWHg5aWlqa0Fk/QVdTdExReW9vPQ" alt="">
+    <h4 class="font-bold text-lg mb-3">Pediatric Dentistry & Family Care</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Gentle, preventive, and comprehensive dental care for all ages.
+    </p>
+    <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Pediatric Dentistry & Family Care">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Braces & Aligners -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+   
+    <img src="https://imgs.search.brave.com/LVv3VbcoQHhs2NPTusmrikdPFjjeUQgLBw5Ee68e8Ys/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/aWxsdXNpb25hbGln/bmVycy5jb20vYWRt/aW4vYXNzZXRzL3Vw/bG9hZHMvYmxvZ2lt/YWdlL0RpZmZlcmVu/Y2VfYmV0d2Vlbl9B/bGlnbmVyc192c19i/cmFjZXNfLV9JbGx1/c2lvbl9BbGlnbmVy/cy5qcGc" alt="">
+    <h4 class="font-bold text-lg mb-3">Braces & Aligners</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Advanced orthodontic solutions including metal braces and clear aligners.
+    </p>
+<a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Braces & Aligners">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Restorative Dentistry -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+    
+    <img src="https://imgs.search.brave.com/NCaDKL-4K9z-f0mMbT01ADloOZQJWy3F5pDIKvOvUek/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTM2/ODU1OTgyMS9waG90/by9yZXN0b3JhdGl2/ZS1kZW50aXN0cnkt/bXVzbGltLWZlbWFs/ZS1wYXRpZW50LWhv/bGRpbmctbWlycm9y/LWFuZC1sb29raW5n/LWF0LWhlci1zbWls/ZS5qcGc_cz02MTJ4/NjEyJnc9MCZrPTIw/JmM9NVVnQ3F4bVFG/Z3NDSWpBdmlpTVhM/ZERkMjdUbFFrU3I3/MTlneG83WGdCOD0" alt="">
+    <h4 class="font-bold text-lg mb-3">Restorative Dentistry</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Fillings, crowns, bridges, and treatments to restore damaged teeth.
+    </p>
+   <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Restorative Dentistry">
+  Book Appointment
+</a>
+
+  </div>
+
+  <!-- Endodontics -->
+  <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-xl transition-all border-b-4 border-brand-sky group">
+    
+    <img src="https://imgs.search.brave.com/gZJ7SXsKCBZVKKG0rBPWouWcD5VPHSI4PXh5mqc_4ng/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9lbmRv/ZG9udGljcy1kLXJl/bmRlcmluZ3Mtcm9v/dC1jYW5hbC1wcm9j/ZWR1cmUtNzA2MTYw/NjguanBn" alt="">
+    <h4 class="font-bold text-lg mb-3">Endodontics</h4>
+    <p class="text-sm text-gray-500 mb-6">
+      Painless root canal treatments using modern rotary technology.
+    </p>
+  <a href="#"
+   class="text-brand-sky text-xs font-bold hover:underline uppercase whatsapp-btn"
+   data-service="Endodontics (Root Canal Treatment)">
+  Book Appointment
+</a>
+
+  </div>
+
+</div>
+
+</section>
+
+
+
+   
+
+     <footer class="bg-gray-900 text-gray-500 py-8 text-center text-xs">
+        <p>&copy; 2026 Muskurahat DENTAL Studio. All Rights Reserved. | Designed by Spine India Technologies</p>
+    </footer>
+<script src="assets/js/script.js"></script>
+<!-- <script src="assets/js/script.js"></script> -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Interaction: Add hover animation for Treatment cards
+        const cards = document.querySelectorAll('.bg-white.p-8');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.querySelector('i').style.transform = 'scale(1.2)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.querySelector('i').style.transform = 'scale(1)';
+            });
+        });
+
+        // Smooth Navbar Shrink on Scroll
+        window.onscroll = function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-md');
+                header.querySelector('.py-3').classList.replace('py-3', 'py-1');
+            } else {
+                header.classList.remove('shadow-md');
+                header.querySelector('.py-1').classList.replace('py-1', 'py-3');
+            }
+        };
+    </script>
+</body>
+</html>
